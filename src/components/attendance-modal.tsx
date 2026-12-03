@@ -104,7 +104,7 @@ export default function AttendanceModal({ open, onClose }: Props) {
               type="button"
               onClick={onClose}
               aria-label="Close attendance confirmation"
-              className="absolute right-3 top-3 z-20 grid h-11 w-11 place-items-center rounded-full border border-white/20 bg-forest-deep/80 text-white shadow-lg transition hover:rotate-90 hover:bg-culture-red focus-visible:outline-gold"
+              className="fixed right-4 top-4 z-20 grid h-11 w-11 place-items-center rounded-full border border-white/20 bg-forest-deep/80 text-white shadow-lg transition hover:rotate-90 hover:bg-culture-red focus-visible:outline-gold sm:absolute sm:right-3 sm:top-3"
             >
               <X className="h-5 w-5" aria-hidden="true" />
             </button>

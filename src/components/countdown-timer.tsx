@@ -134,7 +134,12 @@ export default function CountdownTimer() {
           </motion.div>
         ) : (
           <>
-            <div className="mx-auto mt-9 grid max-w-4xl grid-cols-4 gap-2 sm:mt-12 sm:gap-4" role="timer" aria-live="off">
+            <div
+              className="mx-auto mt-9 grid max-w-4xl grid-cols-4 gap-2 sm:mt-12 sm:gap-4"
+              role="timer"
+              aria-live="off"
+              aria-label={`${timeLeft.days} days, ${timeLeft.hours} hours, ${timeLeft.minutes} minutes and ${timeLeft.seconds} seconds until the WUSA Mulembe Retreat 2026`}
+            >
               {UNITS.map((unit, index) => {
                 const value = timeLeft[unit.key];
                 const display = String(value).padStart(2, "0");
@@ -160,6 +165,7 @@ export default function CountdownTimer() {
                           exit={reduceMotion ? { opacity: 0 } : { y: "-45%", opacity: 0 }}
                           transition={{ duration: 0.22, ease: "easeOut" }}
                           className="block"
+                          aria-hidden="true"
                         >
                           {display}
                         </motion.span>
