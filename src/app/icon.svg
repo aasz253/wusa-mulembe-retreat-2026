@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="WUSA logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5C542"/>
+      <stop offset="1" stop-color="#D9A928"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#064E32"/>
+  <path d="M32 9 50 19v17c0 10.4-7.3 16.9-18 20-10.7-3.1-18-9.6-18-20V19L32 9Z" fill="none" stroke="url(#g)" stroke-width="2.5"/>
+  <path d="M20 40c4.5-5.5 8.7-8.8 12-9.8 3.3 1 7.5 4.3 12 9.8" fill="none" stroke="#F5C542" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="32" cy="24" r="5.2" fill="url(#g)"/>
+  <path d="M25.5 50.5h13" stroke="#F5C542" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
